@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARQ IA - Tutor de Arquitetura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div class="logo">
+                <span class="icon">💻</span>
+                <div>
+                    <h1>ARQ IA</h1>
+                    <p>Tutor de Arquitetura de Computadores</p>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <button type="button" id="new-chat-button">
+                    + Nova conversa
+                </button>
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    IA LOCAL
+                </div>
+            </div>
+        </header>
+
+        <main class="chat-container">
+
+            <div class="welcome">
+                <h2>Olá! Seja bem-vindo ao ARQ IA.</h2>
+                <p>
+                    Sou seu tutor de Arquitetura de Computadores.
+                    Faça uma pergunta e vamos estudar juntos!
+                </p>
+            </div>
+
+            <!-- Histórico das mensagens -->
+            <div id="chat-messages" class="chat-messages">
+
+                <div class="message assistant">
+                    <div class="message-label">ARQ IA</div>
+                    <div class="message-content">
+                        Olá! Como posso ajudar nos seus estudos hoje?
+                    </div>
+                </div>
+
+            </div>
+
+           
+<!-- Seleção do modo de resposta -->
+<div class="mode-selector">
+
+    <p class="mode-title">ESCOLHA COMO DESEJA ESTUDAR</p>
+
+    <div class="mode-options">
+
+        <button
+            type="button"
+            class="mode-card active"
+            data-mode="normal"
+        >
+            <span class="mode-icon">💬</span>
+
+            <span class="mode-name">Chat normal</span>
+
+            <span class="mode-description">
+                Converse com a IA local.
+            </span>
+        </button>
+
+        <button
+            type="button"
+            class="mode-card"
+            data-mode="documentos"
+        >
+            <span class="mode-icon">📚</span>
+
+            <span class="mode-name">Consultar apostilas</span>
+
+            <span class="mode-description">
+                Respostas baseadas nos documentos.
+            </span>
+
+            <span class="mode-tag">RAG</span>
+        </button>
+
+    </div>
+
+    <input
+        type="hidden"
+        id="response-mode"
+        value="normal"
+    >
+
+</div>
+
+            <!-- Campo de pergunta -->
+            <form id="chat-form" class="chat-form">
+
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Digite sua pergunta..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="send-button">
+                    Enviar ➤
+                </button>
+
+            </form>
+
+            <p class="footer">
+                ARQ IA - Inteligência Artificial Local
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="/script.js"></script>
+
+</body>
+</html>

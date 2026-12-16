@@ -1,0 +1,8 @@
+ARQUITETURA DE COMPUTADORES
+
+A memória RAM é uma memória volátil utilizada
+para armazenar temporariamente os dados e
+programas que estão sendo utilizados pelo computador.
+
+O processador (CPU) executa instruções e realiza
+operações lógicas e aritméticas.
